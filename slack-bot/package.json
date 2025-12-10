@@ -1,0 +1,19 @@
+{
+  "name": "slack-bot",
+  "version": "1.0.0",
+  "description": "This is for the bot testing of slack",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "sla"
+  ],
+  "author": "ganesh",
+  "license": "ISC",
+  "dependencies": {
+    "@slack/bolt": "^4.6.0",
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3"
+  }
+}
